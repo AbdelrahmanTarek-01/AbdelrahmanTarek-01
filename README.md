@@ -1,16 +1,17 @@
-## Hi there 👋
+# Abdelrahman Tarek
 
-<!--
-**AbdelrahmanTarek-01/AbdelrahmanTarek-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer & Full Stack Developer specializing in scalable SaaS platforms, modern frontend architecture, and high-performance web applications.
 
-Here are some ideas to get you started:
+## Portfolio
+🔗 [abdelrahman-tarek.vercel.app](https://abdelrahman-tarek.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- React
+- Next.js
+- TypeScript
+- Supabase
+- Node.js
+
+## Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/abdelrahman-tarek0119)
+- 🐦 [X / Twitter](https://x.com/Abdelrahmant001)
